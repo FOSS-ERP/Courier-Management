@@ -339,7 +339,7 @@ def booking_of_shipment(doc):
                     "consignorGSTINNo": frappe.db.get_value("Address", doc.pickup_address_name, "gstin") or '',
                     "CustDeliveyDate": "",
                     "custVendCode": "BLRS001",
-                    "declCargoVal": flt(doc.invoice_value) or flt(doc.value_of_goods),
+                    "declCargoVal": flt(doc.value_of_goods) or flt(doc.invoice_value),
                     "deliveryStn": "",
                     "docketNo": doc.awb_number,
                     "EWAYBILL": ewaybill_no,
